@@ -1,0 +1,7 @@
+---
+- name: install jenkins and terraform
+  hosts: master
+  become: true
+  tasks:
+  - name: run a script
+    script: install.sh
